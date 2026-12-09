@@ -21,6 +21,3 @@ router.post('/forgot-password', asyncHandler(requestPasswordReset));
 router.post('/reset-password', asyncHandler(resetPassword));
 
 module.exports = router;
-
-
-
