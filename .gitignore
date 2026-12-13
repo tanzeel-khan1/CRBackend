@@ -9,7 +9,6 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
-.env
 # Build / coverage
 dist/
 build/
@@ -18,7 +17,4 @@ coverage/
 # Runtime files
 *.pid
 *.pid.lock
-
-# Cache
-.cache/
-.npm/
+config.bat
