@@ -18,7 +18,3 @@ coverage/
 # Runtime files
 *.pid
 *.pid.lock
-
-# Cache
-.cache/
-.npm/
